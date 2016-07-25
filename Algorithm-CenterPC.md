@@ -1,0 +1,6 @@
+## Description
+CenterPC is a algotitm allowed to translate a point cloud at the origin of the scene.
+
+## Example:
+### Before the exectution of CenterPC algorithm:![Before](https://github.com/JJponciano/JavaPointCloud/blob/master/resources/BeforeCenter.png)
+### After the exectution of CenterPC algorithm:![After](https://github.com/JJponciano/JavaPointCloud/blob/master/resources/AfterCenter.png)
