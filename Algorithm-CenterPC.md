@@ -3,9 +3,9 @@ CenterPC is a algotitm allowed to translate a point cloud at the origin of the s
 
 ## Example:
 ```java
-String pathfile = "table.txt";<br/>
- //read the point cloud.
- ReadPCfromTXT reader = new ReadPCfromTXT(pathfile);
+String pathfile = "table.txt";
+//read the point cloud.
+ReadPCfromTXT reader = new ReadPCfromTXT(pathfile);
 reader.run();
 //center the point cloud.
 CenterPC center = new CenterPC(reader.getCloud());
