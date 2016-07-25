@@ -2,7 +2,7 @@
 CenterPC is a algotitm allowed to translate a point cloud at the origin of the scene.
 
 ## Example:
-` String pathfile = "table.txt";
+` String pathfile = "table.txt";<br/>
  //read the point cloud.
  ReadPCfromTXT reader = new ReadPCfromTXT(pathfile);
 reader.run();
