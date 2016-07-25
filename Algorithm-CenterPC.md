@@ -10,6 +10,6 @@ reader.run();
 //center the point cloud.
 CenterPC center = new CenterPC(reader.getCloud());
 center.run();
-`
+```
 ### Before the exectution of CenterPC algorithm:![Before](https://github.com/JJponciano/JavaPointCloud/blob/master/resources/BeforeCenter.png)
 ### After the exectution of CenterPC algorithm:![After](https://github.com/JJponciano/JavaPointCloud/blob/master/resources/AfterCenter.png)
